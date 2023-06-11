@@ -15,11 +15,10 @@ anyone except as described in this Privacy Policy.
 
 ### Information Collection and Use
 
-All information in my Servive that
-will be retained on your device and is 
-not collected by me in any way, _except for new words 
-that are stored in the cloud database to replenish the dictionary. 
-These words are in no way tied to the user's device_.
+All user data in my Service that will be stored on your device 
+and is not collected by me in any way. _The application saves only 
+new words in the cloud database during the translation process to replenish the dictionary. 
+These words are in no way tied to the user's device and/or any user identifiers_.
 
 I want to inform you that whenever you
 use my Service, in a case of an error in the app
